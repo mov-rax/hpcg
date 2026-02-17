@@ -1,0 +1,1 @@
+This repo conatins fuhark-based HPL and HPCG benchmarks.
